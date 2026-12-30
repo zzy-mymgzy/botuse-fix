@@ -1,0 +1,5 @@
+{
+ "schemaVersion":1,"id":"botuse","version":"1.0.0","name":"Bot Use Fix",
+ "environment":"server","mixins":["botuse.mixins.json"],
+ "depends":{"minecraft":"26.1.2","java":">=25","fabricloader":">=0.18.3","carpet":"26.1+v260402"}
+}
